@@ -15,3 +15,7 @@ https://www.ncvec.org/index.php/2023-2027-general-question-pool-release,
 https://www.ncvec.org/index.php/2024-2028-extra-class-question-pool-release
 
 When NCVEC issues new errata: replace the .docx (same file name), update this table, run `npm run pools && npm test`.
+
+
+For how quizzes draw questions from these pools (and why full exams match the official distribution), see
+[the main README](../README.md#do-practice-exams-match-the-real-exam).
