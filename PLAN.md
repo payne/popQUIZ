@@ -1,4 +1,4 @@
-# PQ — Pop Quiz (pq.n3pay.net)
+# PQ — Pop Quiz (pq.n3pay.net, pq.ojug.org)
 
 Groups of people take the same FCC amateur radio exam practice quiz — same questions, same order,
 same answer order — then compare results to start discussions about the material.
@@ -8,7 +8,7 @@ Decisions below were settled in a design grilling session on 2026-11-17 (Q1–Q4
 ## Platform
 
 - Cloudflare free tier: one **Worker** (Hono API) + **Static Assets** + **D1** + **Cron Trigger** (cleanup) + **Turnstile**.
-- `pq.n3pay.net` as a Worker Custom Domain (n3pay.net DNS is already on Cloudflare).
+- `pq.n3pay.net` and `pq.ojug.org` as Worker Custom Domains on the same Worker and D1 (both zones are on Cloudflare); quiz codes work on either domain.
 - Front end: **Preact + Vite + TypeScript**, built as a **PWA from day one** (vite-plugin-pwa / Workbox).
 - Private GitHub repo; deploy by hand with `npx wrangler deploy` (CI later).
 - Expected scale: small groups (club / friends), < ~50 people per quiz, a few hundred quizzes per month.

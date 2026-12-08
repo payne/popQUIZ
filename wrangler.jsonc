@@ -17,7 +17,10 @@
       "migrations_dir": "migrations"
     }
   ],
-  "routes": [{ "pattern": "pq.n3pay.net", "custom_domain": true }],
+  "routes": [
+    { "pattern": "pq.n3pay.net", "custom_domain": true },
+    { "pattern": "pq.ojug.org", "custom_domain": true }
+  ],
   // Daily at 04:17 UTC: delete quizzes older than 30 days; score anyone left in a quiz whose 7 days ran out.
   "triggers": { "crons": ["17 4 * * *"] },
   // Per-key limits (per Cloudflare location, best effort). Keys: client IP for create/join/read,

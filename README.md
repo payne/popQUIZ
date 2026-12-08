@@ -1,6 +1,6 @@
 # Pop Quiz
 
-**Take FCC amateur radio practice exams together and compare results.** Live at **https://pq.n3pay.net**.
+**Take FCC amateur radio practice exams together and compare results.** Live at **https://pq.n3pay.net** and **https://pq.ojug.org** (one Worker and database serve both).
 
 One person starts a quiz and shares the link (or a QR code). Everyone who joins gets exactly the same
 questions in the same order. When people finish, they can see a leaderboard and how the group answered each

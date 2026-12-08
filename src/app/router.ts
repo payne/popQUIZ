@@ -1,4 +1,4 @@
-// Routes: "/" (home), "/about", "/usage", and "/<CODE>" (a quiz). Share links are pq.n3pay.net/<CODE>.
+// Routes: "/" (home), "/about", "/usage", and "/<CODE>" (a quiz). Share links are <origin>/<CODE>, e.g. pq.n3pay.net/<CODE> or pq.ojug.org/<CODE>.
 
 import { useEffect, useState } from 'preact/hooks';
 import { CODE_RE } from '../shared/api.ts';
